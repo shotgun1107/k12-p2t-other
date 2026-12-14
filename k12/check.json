@@ -1,0 +1,13 @@
+{
+  "tests": [
+    [
+      "node",
+      "--test",
+      "test_service.cjs"
+    ]
+  ],
+  "locks": [
+    "package-lock.json"
+  ],
+  "migration_check": null
+}
