@@ -1,0 +1,8 @@
+{
+  "name": "k12-p2t-other",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node --test test_service.cjs"
+  }
+}

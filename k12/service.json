@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "service_id": "p2t-other",
+  "runtime": {
+    "profile": "node-22",
+    "command": [
+      "node",
+      "server.cjs"
+    ],
+    "port": 8080,
+    "memory_mib": 128,
+    "cpu": 1,
+    "pids": 32,
+    "max_body_kib": 64
+  },
+  "data": {
+    "kind": "none"
+  },
+  "health": {
+    "path": "/healthz",
+    "version_path": "/version"
+  },
+  "read": {
+    "logs": false,
+    "metrics": false
+  },
+  "domains": [
+    {
+      "kind": "sub",
+      "name": "p2t-other.kimimrom.com"
+    }
+  ]
+}
